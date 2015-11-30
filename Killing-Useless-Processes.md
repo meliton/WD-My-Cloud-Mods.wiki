@@ -1,4 +1,7 @@
-**Kill useless process that eats up CPU cycles.**
+**Kill useless processes that eat up CPU cycles.**
+
+To make your WD My Cloud run as fast as possible, you should permanently disable the two process that bring this NAS to it's knees: *indexing service* and *thumbnail service*. 
+
 
 1st, stop both processes...
  ```java

@@ -1,17 +1,7 @@
 ### Here's How to Install SickRage on your WD My Cloud running Firmware Release 4.04.01-112 (10/21/2015)
 
-**Kill useless process that eats up CPU cycles.**
+To make your WD My Cloud run as fast as possible, you should permanently disable the two process that bring this NAS to it's knees: *indexing service* and *thumbnail service*. It's entirely optional but highly recommended. 
 
-1st, stop both processes...
-
- ``/etc/init.d/wdmcserverd stop``        <-- stops indexing service
-
- ``/etc/init.d/wdphotodbmergerd stop``   <-- stops thumbnail service
- 
-2nd, disable permanently...
-
-    update-rc.d wdphotodbmergerd disable
-    update-rc.d wdmcserverd disable
 
  
 Next, double-check 'man' folder ownership.

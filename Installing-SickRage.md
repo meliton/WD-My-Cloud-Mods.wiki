@@ -3,21 +3,28 @@
 Kill useless process that eats up CPU cycles.
 
 1st, stop both processes...
+
  /etc/init.d/wdmcserverd stop        <-- stops indexing service
+
  /etc/init.d/wdphotodbmergerd stop   <-- stops thumbnail service
  
 2nd, disable permanently...
+
  update-rc.d wdphotodbmergerd disable
+
  update-rc.d wdmcserverd disable
 
  
 Next, double-check 'man' folder ownership.
+
  When you install packages, the /var/cache/man might have 'root' ownership instead of 'man'. 
  This causes an 'fopen: Permission denied' when "Processing triggers for man-db ..."
 
  drwxr-sr-x 29 root root 4096 Oct 24  2013 man   <-- wrong!!!
+
  drwxr-sr-x 29 man  root 4096 Oct 24  2013 man   <-- right!!!
  
+
  To fix it, type: chown -R man:root /var/cache/man
 
 

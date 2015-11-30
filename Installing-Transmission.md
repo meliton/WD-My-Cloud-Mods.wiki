@@ -17,10 +17,10 @@
   
 #### Next, add the shares (and chmod it) for transmission to use.
 
-    mkdir /shares/transmission             <-- main transmission folder
-    mkdir /shares/transmission/downloads   <-- scratch space for active downloads
-    mkdir /shares/transmission/finished    <-- completed downloads folder
-    chmod -R 777 /shares/transmission      <-- make sure everyone can read/write to them
+    mkdir /shares/transmission               # <-- main transmission folder
+    mkdir /shares/transmission/downloads     # <-- scratch space for active downloads
+    mkdir /shares/transmission/finished      # <-- completed downloads folder
+    chmod -R 777 /shares/transmission        # <-- make sure everyone can read/write to them
 
 #### Although shares are created, WD My Cloud is not sharing them. To fix this:
 
@@ -29,10 +29,10 @@ http to WD MyCloud --> click Shares, then add a share called 'transmission'
 #### Test run transmission: Specify username, password, download path and location of config file
 
     transmission-daemon -f -t -u user -v password 
-    -w /shares/transmission/finished                        <-- sets download folder
-    --incomplete-dir /shares/transmission/downloads         <-- sets incomplete download folder
-    -g /etc/transmission-daemon/                            <-- sets configuration directory
-    -a 192.168.*.*                                          <-- sets rpc-whitelist to Class C subnet
+    -w /shares/transmission/finished                       # <-- sets download folder
+    --incomplete-dir /shares/transmission/downloads        # <-- sets incomplete download folder
+    -g /etc/transmission-daemon/                           # <-- sets configuration directory
+    -a 192.168.*.*                                         # <-- sets rpc-whitelist to Class C subnet
   
   
 #### Shutdown service and edit config file to allow any IP to connect to transmission

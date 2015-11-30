@@ -18,7 +18,7 @@ Next, double-check 'man' folder ownership.
 
  When you install packages, the ``/var/cache/man`` might have 'root' ownership instead of 'man'. 
 
- This causes an ``'fopen: Permission denied'`` when ``"Processing triggers for man-db ..."``****
+ This causes an ``'fopen: Permission denied'`` when ``"Processing triggers for man-db ..."``
 
  ``drwxr-sr-x 29 root root 4096 Oct 24  2013 man``   <-- wrong!!!
 

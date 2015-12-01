@@ -4,20 +4,22 @@
 
 * Best Practices
 
-* Installing
+* Installing Software
 
-* Installing SickRage
+  * Installing SickRage
 
-* Installing SickBeard
+  * Installing SickBeard
 
-* Installing Transmission
+  * Installing Transmission
 
-* Installing Git
+  * Installing Git
 
-* Installing htop
+  * Installing htop
 
 
 * Cross-Compiling Tips
 
-* Selecting Virtual Machine Software
+  * Selecting Virtual Machine Software
+
+  * VMWare Configuration
 

@@ -2,7 +2,7 @@
 
 * About
 
-* Best Practices
+* [Best Practices](../wiki/Best-Practices)
 
 * Installing Software
 
@@ -10,7 +10,7 @@
 
   * Installing SickBeard
 
-  * Installing Transmission
+  * [Installing Transmission](../wiki/Installing-Transmission)
 
   * Installing Git
 

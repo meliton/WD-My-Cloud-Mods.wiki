@@ -27,17 +27,17 @@ It's needed to unrar (unzip/decompress) TV shows that come down in ``.rar`` form
   
 ### II. [Install Git](../wiki/Installing-Git)
 
--git depends...
+First, the ``git`` dependencies
 
     dpkg -i libcurl3-gnutls_7.26.0-1+wheezy13_armhf.deb
     dpkg -i liberror-perl_0.17-1_all.deb
   
--git recommends...(adds enhanced functions but not truly required)
+Then, the optional (but recommended) ``git`` recommends
 
     dpkg -i patch_2.6.1-3_armhf.deb
     dpkg -i less_444-4_armhf.deb
   
--then git... (git-man is depends)...
+Finally ``git-man`` (manual) and then the ``git`` package
 
     dpkg -i git-man_1.7.10.4-1+wheezy1_all.deb
     dpkg -i git_1.7.10.4-1+wheezy1_armhf.deb

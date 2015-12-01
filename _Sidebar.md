@@ -6,7 +6,7 @@
 
 * Installing Software
 
-  * Installing SickRage
+  * [Installing SickRage](../Installing-Sickrage)
 
   * Installing SickBeard
 

@@ -18,6 +18,8 @@
 
   * [Installing unrar](../wiki/Installing-Unrar)
 
+  * [References](../wiki/References)
+
 
 * Cross-Compiling Tips
 

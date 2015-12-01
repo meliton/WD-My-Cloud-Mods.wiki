@@ -16,6 +16,8 @@
 
   * [Installing htop](../wiki/Installing-htop)
 
+  * [Installing unrar](../wiki/Installing-Unrar)
+
 
 * Cross-Compiling Tips
 

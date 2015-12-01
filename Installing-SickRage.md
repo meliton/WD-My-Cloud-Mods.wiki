@@ -20,12 +20,12 @@ Next, double-check 'man' folder ownership.
 
 ### I. [Install Unrar](../wiki/Installing-Unrar)
 
--It's needed to unrar tv shows that come down in split rars 
+It's needed to unrar (unzip/decompress) TV shows that come down in ``.rar`` format. 
 
   ``dpkg -i unrar_4.1.4-1+deb7u1_armhf.deb``
 
   
-### II. Install Git
+### II. [Install Git](../wiki/Installing-Git)
 
 -git depends...
 

@@ -1,4 +1,4 @@
-* Home
+* [Home](../wiki/Home)
 
 * About
 
@@ -8,7 +8,7 @@
 
   * [Installing SickRage](../wiki/Installing-Sickrage)
 
-  * Installing SickBeard
+  * [Installing SickBeard](../wiki/Installing-SickBeard)
 
   * [Installing Transmission](../wiki/Installing-Transmission)
 

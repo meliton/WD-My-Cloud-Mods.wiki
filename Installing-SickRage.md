@@ -18,21 +18,14 @@ Next, double-check 'man' folder ownership.
  To fix it, type: ``chown -R man:root /var/cache/man``
 
 
-###I. Install Htop
-
--A much better interactive processes viewer
-
-  ``dpkg -i htop_1.0.1-1_armhf.deb``
-
-
-###II. Install Unrar
+### I. Install Unrar
 
 -It's needed to unrar tv shows that come down in split rars 
 
   ``dpkg -i unrar_4.1.4-1+deb7u1_armhf.deb``
 
   
-###III. Install Git
+### II. Install Git
 
 -git depends...
 
@@ -50,7 +43,7 @@ Next, double-check 'man' folder ownership.
     dpkg -i git_1.7.10.4-1+wheezy1_armhf.deb
 
   
-###IV. Install Python
+###III. Install Python
 
 -Basic python package
 
@@ -62,12 +55,12 @@ Next, double-check 'man' folder ownership.
     dpkg -i python-openssl_0.13-2+deb7u1_armhf.deb
 
 
-###V. Clone SickRage (Get Using Git)
+### IV. Clone SickRage (Get Using Git)
 
     git clone https://github.com/SickRage/SickRage.git /opt/sickrage
   
 
-###VI. Run SickRage (Testing)
+### V. Run SickRage (Testing)
 
     python /opt/sickrage/SickBeard.py -d
   
@@ -76,7 +69,7 @@ Next, double-check 'man' folder ownership.
  ie...  ``http://192.168.1.120:8081``
 
 
-###VII. Run SickRage as a Service (survives reboots) 
+### VI. Run SickRage as a Service (survives reboots) 
 
 -create sickrage config file
 

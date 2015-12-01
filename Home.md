@@ -10,5 +10,5 @@ Supported models include:
 
 Supported firmware is **Firmware Release 4.04.01-112 (10/21/2015)**
 
-This firmware is part of the dreaded [64K pages memory](../home/../64K-Pages-Memory) update that took place with the version 4.x firmware revision.
+This firmware is part of the dreaded [64K pages memory](../home/../wiki/64K-Pages-Memory) update that took place with the version 4.x firmware revision.
 

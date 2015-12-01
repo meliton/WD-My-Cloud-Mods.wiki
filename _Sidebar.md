@@ -12,9 +12,9 @@
 
   * [Installing Transmission](../wiki/Installing-Transmission)
 
-  * Installing Git
+  * [Installing Git](../wiki/Installing-Git)
 
-  * Installing htop
+  * [Installing htop](../wiki/Installing-htop)
 
 
 * Cross-Compiling Tips

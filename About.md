@@ -25,11 +25,11 @@ They run WD Red Drives: 2 TB (WD20EFRX), 3 TB (WD30EFRX), 4 TB (WD40EFRX), and 6
 
 #### Mod-ability
 
-Since these NAS boxes are running an open source Linux distro, their source code **MUST** be made available to users, as per open-source licensing agreements. 
+Since these NAS boxes are running an open source GNU Linux distro, their source code ***MUST*** be made available to end users, as per open-source licensing agreements. 
 
 It can be downloaded from WD's Support website. It's called <a href="http://support.wdc.com/downloads.aspx?p=233&lang=en" target="_blank">WD My Cloud GPL Source Code - Supports 04.xx.xx </a>.
 
-From what users are saying, it's a lot tougher to compile packages since WD changed the way their toolkit compiles packages. It requires 64K pages memory so you cannot just ``apt-get install`` software. You'll need to cross-compile the source code on a Debian/Ubuntu system specifically for the armhf processor in 64K page memory mode.
+From what users are saying, it's a lot tougher to compile packages running on firmware 04.xx.xx since WD changed the way their toolkit compiles packages. They changed from 4K memory pages to 64K memory pages so you cannot just ``apt-get install`` software. You'll need to cross-compile the source code on a Debian/Ubuntu system specifically for the armhf processor in 64K page memory mode.
 
 I've already done quite a bit of the dirty work since you can just download the ``.deb`` packages from the ``FILES`` repository and install what you need to get your NAS box to learn new tricks.
 

@@ -6,7 +6,7 @@
 
 * Installing Software
 
-  * [Installing SickRage](../Installing-Sickrage)
+  * [Installing SickRage](../wiki/Installing-Sickrage)
 
   * Installing SickBeard
 

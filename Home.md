@@ -1,3 +1,14 @@
-### You will find tutorials here on how to mod your WD My Cloud storage device.
+### You will find tutorials here on how to mod your WD My Cloud storage device
 
-You'll need SSH access to your WD My Cloud for most of the tutorials.
+Supported models include: 
+
+  * WD My Cloud WDBCTL0020HWT NAS Server 2 TB
+  * WD My Cloud WDBCTL0030HWT NAS Server 3 TB
+  * WD My Cloud WDBCTL0040HWT NAS Server 4 TB
+  * WD My Cloud WDBCTL0060HWT NAS Server 6 TB
+
+
+Supported firmware is **Firmware Release 4.04.01-112 (10/21/2015)**
+
+This firmware is part of the dreaded 64K pages memory update that took place with the version 4.x firmware revision.
+

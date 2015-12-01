@@ -18,7 +18,7 @@ Next, double-check 'man' folder ownership.
  To fix it, type: ``chown -R man:root /var/cache/man``
 
 
-### I. Install Unrar
+### I. [Install Unrar](../wiki/Installing-Unrar)
 
 -It's needed to unrar tv shows that come down in split rars 
 

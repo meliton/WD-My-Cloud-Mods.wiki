@@ -22,3 +22,12 @@
 
 
 ### WD Cross Compiling
+
+
+### 64K Memory Page
+
+<a href="https://en.wikipedia.org/wiki/Page_%28computer_memory%29" target="_blank">Wikipedia (computer memory)</a>
+
+<a href="http://yarchive.net/comp/linux/page_sizes.html" target="_blank">Linus Torvalds Discusses 64K Page Memory</a>
+
+

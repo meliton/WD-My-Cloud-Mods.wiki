@@ -4,19 +4,9 @@ To make your WD My Cloud run as fast as possible, you should permanently disable
 
 
  
-Next, double-check 'man' folder ownership.
+Next, check for the [``man`` Folder Ownership Bug.](../wiki/Man-Folder-Bug)
 
- When you install packages, the ``/var/cache/man`` might have 'root' ownership instead of 'man'. 
-
- This causes an ``'fopen: Permission denied'`` when ``"Processing triggers for man-db ..."``
-
- ``drwxr-sr-x 29 root root 4096 Oct 24  2013 man``   <-- wrong!!!
-
- ``drwxr-sr-x 29 man  root 4096 Oct 24  2013 man``   <-- right!!!
  
-
- To fix it, type: ``chown -R man:root /var/cache/man``
-
 
 ### [I. Install Unrar](../wiki/Installing-Unrar)
 

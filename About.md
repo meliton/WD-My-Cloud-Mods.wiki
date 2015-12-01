@@ -35,7 +35,7 @@ I've already done quite a bit of the dirty work since you can just download the 
 
 I will continue to update packages, as needed, and put out as much info to help you out. If there are any packages you would like to see, let me know.
 
-I've included a References page in the wiki on where I picked up these tricks if you want to check things out there as well. 
+I've included a [References](../References) page in the wiki on where I picked up these tricks if you want to check things out there as well. 
 
 
  

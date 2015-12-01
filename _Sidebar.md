@@ -1,6 +1,6 @@
 * [Home](../wiki/Home)
 
-* About
+* [About](../wiki/About)
 
 * [The Basics](../wiki/The-Basics)
 

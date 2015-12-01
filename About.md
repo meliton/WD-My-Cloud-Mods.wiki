@@ -31,7 +31,7 @@ It can be downloaded from WD's Support website. It's called <a href="http://supp
 
 From what users are saying, it's a lot tougher to compile packages running on firmware 04.xx.xx since WD changed the way their toolkit compiles packages. They changed from 4K memory pages to 64K memory pages so you cannot just ``apt-get install`` software. You'll need to cross-compile the source code on a Debian/Ubuntu system specifically for the armhf processor in 64K page memory mode.
 
-I've already done quite a bit of the dirty work since you can just download the ``.deb`` packages from the ``FILES`` repository and install what you need to get your NAS box to learn new tricks.
+I've already done quite a bit of the dirty work since you can just download the ``.deb`` packages from the ``Files`` folder in this repository and install what you need to get your NAS box to learn new tricks.
 
 I will continue to update packages, as needed, and put out as much info to help you out. If there are any packages you would like to see, let me know.
 

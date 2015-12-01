@@ -2,7 +2,7 @@
 
 * About
 
-* [Best Practices](../wiki/Best-Practices)
+* [The Basics](../wiki/The-Basics)
 
 * Installing Software
 

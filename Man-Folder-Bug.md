@@ -10,7 +10,7 @@ This causes an ``fopen: Permission denied`` when ``Processing triggers for man-d
 
 ####To check if your firmware has this permission bug, 
 
-``ls -l /var/cache/man``
+``ls -l /var/cache/ | grep "man"``
 
 ####Output
   `` drwxr-sr-x 29 root root 4096 Oct 24  2013 man`` <-- BAD !!!

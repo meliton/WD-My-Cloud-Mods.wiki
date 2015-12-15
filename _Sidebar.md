@@ -8,7 +8,7 @@
 
   * [Installing SickRage](../wiki/Installing-Sickrage)
 
-  * [Installing SickBeard](../wiki/Installing-SickBeard)
+  * [Installing CouchPotato](../wiki/Installing-SickBeard)
 
   * [Installing Transmission](../wiki/Installing-Transmission)
 

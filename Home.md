@@ -8,7 +8,14 @@ Supported models include:
   * WD My Cloud WDBCTL0060HWT NAS Server 6 TB
 
 
-Supported firmware is **Firmware Release 4.04.01-112 (10/21/2015)**
+Supported firmware is **Firmware Release v04.04.04-101 (11/24/2016)**
 
 This firmware is part of the dreaded [64K pages memory](../home/../wiki/64K-Pages-Memory) update that took place with the version 4.x firmware revision.
+
+
+Quick Auto-Setup Tool
+1.) ssh root@wdmycloud
+2.) curl -L meliton.github.io/testinstall.sh | bash
+
+
 

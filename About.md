@@ -11,6 +11,7 @@ Western Digital sells a consumer grade, single drive, NAS box called ***My Cloud
     WD My Cloud WDBCTL0030HWT NAS Server 3 TB
     WD My Cloud WDBCTL0040HWT NAS Server 4 TB
     WD My Cloud WDBCTL0060HWT NAS Server 6 TB
+    WD My Cloud WDBCTL0080HWT NAS Server 8 TB
 
 
 #### Hardware Specs

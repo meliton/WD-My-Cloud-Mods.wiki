@@ -8,16 +8,16 @@ When you install packages, the ``/var/cache/man`` might have ``root`` ownership 
 
 This causes an ``fopen: Permission denied`` when ``Processing triggers for man-db ...``
 
-####To check if your firmware has this permission bug, 
+#### To check if your firmware has this permission bug, 
 
 ``ls -l /var/cache/ | grep "man"``
 
-####Output
+#### Output
   `` drwxr-sr-x 29 root root 4096 Oct 24  2013 man`` <-- BAD !!!
 
   `` drwxr-sr-x 29 man  root 4096 Oct 24  2013 man`` <-- GOOD !!!
  
 
-####To fix it, type: 
+#### To fix it, type: 
 ``chown -R man:root /var/cache/man``
 

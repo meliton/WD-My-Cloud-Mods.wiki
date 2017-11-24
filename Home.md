@@ -13,9 +13,9 @@ Supported firmware is **Firmware Release v04.04.04-101 (11/24/2016)**
 This firmware is part of the dreaded [64K pages memory](../home/../wiki/64K-Pages-Memory) update that took place with the version 4.x firmware revision.
 
 
-Quick Auto-Setup Tool
-1.) ssh root@wdmycloud
-2.) curl -L meliton.github.io/testinstall.sh | bash
+Quick Auto-Setup Tool <br>
+1.) ssh root@wdmycloud <br>
+2.) `curl -L meliton.github.io/testinstall.sh | bash` <br>
 
 
 

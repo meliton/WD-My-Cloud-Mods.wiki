@@ -6,6 +6,7 @@ Supported models include:
   * WD My Cloud WDBCTL0030HWT NAS Server 3 TB
   * WD My Cloud WDBCTL0040HWT NAS Server 4 TB
   * WD My Cloud WDBCTL0060HWT NAS Server 6 TB
+  * WD My Cloud WDBCTL0080HWT NAS Server 8 TB
 
 
 Supported firmware is **Firmware Release v04.04.04-101 (11/24/2016)**
